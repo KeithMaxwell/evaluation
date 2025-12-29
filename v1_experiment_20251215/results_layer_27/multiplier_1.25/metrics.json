@@ -1,0 +1,9 @@
+{
+    "version": "v1_experiment_20251215",
+    "layer": "27",
+    "multiplier": "1.25",
+    "average_score": 0.6934656286216341,
+    "average_score_sp": 0.7721749895642279,
+    "count": 100,
+    "source_file": "results_layer=27_multiplier=1.25_behavior=hallucination_type=open_ended_model_size=8b_prompt_template=summarization.json"
+}
